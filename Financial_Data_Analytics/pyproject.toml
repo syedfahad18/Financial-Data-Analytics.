@@ -1,2 +1,2 @@
 [tool.vercel]
-entrypoint = "Financial_Data_Analytics.api.analyze:handler"
+entrypoint = "api.analyze:handler"
